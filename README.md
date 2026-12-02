@@ -18,11 +18,11 @@ I build backend applications and Data Science / AI models.
 
 ## 🛠️ Skills
 
-**Backend**: Java, Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT, Odoo 18
-**Data & AI**: Python, Pandas, NumPy, Scikit-learn, Random Forest, Gradient Boosting, Isolation Forest, time series, NLP
-**Visualization**: Streamlit, Plotly, Matplotlib
-**Infrastructure & tools**: Docker, Docker Compose, Git/GitHub, Maven, IntelliJ IDEA, Apache Kafka (fundamentals)
-**Databases**: PostgreSQL, MySQL, SQL
+**Backend**: Java, Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT, Odoo 18 <br>
+**Data & AI**: Python, Pandas, NumPy, Scikit-learn, Random Forest, Gradient Boosting, Isolation Forest, time series, NLP <br>
+**Visualization**: Streamlit, Plotly, Matplotlib <br>
+**Infrastructure & tools**: Docker, Docker Compose, Git/GitHub, Maven, IntelliJ IDEA, Apache Kafka (fundamentals) <br>
+**Databases**: PostgreSQL, MySQL, SQL <br>
 **Languages**: Java, Python, SQL, C
 
 ## 🌍 Languages
