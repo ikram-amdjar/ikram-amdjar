@@ -9,7 +9,7 @@ I build backend applications and Data Science / AI models.
 
 - **[QCM & Analytics Platform](https://github.com/ikram-amdjar/qcm_project)**: full-stack MVC web app with student and admin spaces, performance dashboard, PDF/Excel export. *Java 17, Spring Boot 3, MySQL, Docker Compose*
 - **[Algorithmic Trading Platform: Oil](repo-link)**: trading system combining technical indicators (RSI, EMA), a Random Forest model and NLP sentiment analysis, with backtesting and a Streamlit dashboard. *Python, Pandas, Scikit-learn, Streamlit, yfinance, TextBlob*
-- **[Odoo 18 Leave & Exit Authorization Module](repo-link)**: ERP module extending the leave workflow (Manager N+1 / HR approval), access rights per user profile, business rules with automated tests. *Python, XML, PostgreSQL, Odoo ORM, Docker*
+- **[Odoo 18 Leave & Exit Authorization Module](https://github.com/ikram-amdjar/odoo-insea)**: ERP module extending the leave workflow (Manager N+1 / HR approval), access rights per user profile, business rules with automated tests. *Python, XML, PostgreSQL, Odoo ORM, Docker*
 
 ## 💼 Experience
 
